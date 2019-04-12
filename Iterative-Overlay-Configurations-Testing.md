@@ -15,4 +15,4 @@ The arguments supplied to this class should look like this: `[inputfilename] [ou
 
 * Classpath
 The classpath should contain jars and configuration files to run this program. The OpenOverlay project should contain all the jars needed to run this program. The configuration files supplied should be the same ones as those found in the deployed version of OpenOverlay, so I suggest just using the "Advanced..." option to add external folders and choose all folders that contain the configuration files for OC, specifically `openoverlay-spring-config.xml` and `oc-overlay-config.xml` since these are used to instantiate the overlay configuration
-![](https://imgur.com/uzegIFC)
+![](https://i.imgur.com/uzegIFC.jpg)
