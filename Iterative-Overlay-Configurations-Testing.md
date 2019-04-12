@@ -11,7 +11,7 @@ The main class should point to `FileSystemOverlayer`
 
 * Arguments
 The arguments supplied to this class should look like this: `[inputfilename] [outputfilename] [key1],[key2],...,[keyN] [value1],[value2],...,[valueN]` where each `key` and `value` supplied will act like an attribute on the document to be used to evaluate if an overlay will be applied or not.
-![](https://imgur.com/bWBRG3f.jpg)
+![](https://i.imgur.com/yBpvPdU.jpg)
 
 * Classpath
 The classpath should contain jars and configuration files to run this program. The OpenOverlay project should contain all the jars needed to run this program. The configuration files supplied should be the same ones as those found in the deployed version of OpenOverlay, so I suggest just using the "Advanced..." option to add external folders and choose all folders that contain the configuration files for OC, specifically `openoverlay-spring-config.xml` and `oc-overlay-config.xml` since these are used to instantiate the overlay configuration
