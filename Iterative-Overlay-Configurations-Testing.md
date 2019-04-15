@@ -10,7 +10,7 @@ The main class should point to `FileSystemOverlayer`
 ![](https://imgur.com/00jJunD.jpg)
 
 * Arguments
-The arguments supplied to this class should look like this: `[inputfilename] [outputfilename] [key1],[key2],...,[keyN] [value1],[value2],...,[valueN]` where each `key` and `value` supplied will act like an attribute on the document to be used to evaluate if an overlay will be applied or not.
+The arguments supplied to this class should look like this: `[inputfilename] [outputfilename] [key1],[key2],...,[keyN] [value1],[value2],...,[valueN]` where each `key` and `value` supplied will act like an attribute on the document to be used to evaluate if an overlay will be applied or not. 
 ![](https://i.imgur.com/yBpvPdU.jpg)
 
 * Classpath
